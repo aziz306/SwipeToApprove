@@ -2,6 +2,10 @@
 
 Your Business Central approval requests as a deck of cards.
 
+<a href="https://www.youtube.com/watch?v=UnwjI-GBjD8"><img src="docs/video.jpg" width="820" alt="Video: what if approvals worked like a dating app? Business Central loves the swipe"></a>
+
+[Watch the video on YouTube](https://www.youtube.com/watch?v=UnwjI-GBjD8) (1:38) or [download the extension](https://github.com/aziz306/SwipeToApprove/releases/latest).
+
 | Gesture | Key | Decision |
 |---|---|---|
 | Swipe right | → | Approve |
@@ -24,6 +28,10 @@ Open [demo/index.html](demo/index.html) in a browser. The data is fictional.
 ## Install
 
 Requires Business Central 26 or later.
+
+**Without VS Code:** download the ZIP from the [latest release](https://github.com/aziz306/SwipeToApprove/releases/latest) and unzip it. In Business Central, open **Extension Management**, choose **Upload Extension** and select the `.app` file. Then assign the **Swipe to Approve** permission set to your approvers.
+
+**From the source code:**
 
 1. Open the `SwipeToApprove` folder in VS Code with the AL Language extension.
 2. Create your `launch.json`, then run **AL: Download symbols**.
