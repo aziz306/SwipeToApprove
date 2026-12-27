@@ -9,10 +9,10 @@ Your Business Central approval requests as a deck of cards.
 | Swipe up | ↑ | Delegate |
 
 <p>
-  <img src="docs/deck.png" width="240" alt="Card with a purchase order to approve">
-  <img src="docs/swipe.png" width="240" alt="Card being swiped to the right, stamped Approve">
-  <img src="docs/reason.png" width="240" alt="Question that asks why the purchase order is rejected">
-  <img src="docs/undo.png" width="240" alt="Next card, with a bar to undo the last approval">
+  <img src="docs/deck.png" width="200" alt="Card with a purchase order to approve">
+  <img src="docs/swipe.png" width="200" alt="Card being swiped to the right, stamped Approve">
+  <img src="docs/reason.png" width="200" alt="Question that asks why the purchase order is rejected">
+  <img src="docs/undo.png" width="200" alt="Next card, with a bar to undo the last approval">
 </p>
 
 New here? Read the [user guide](docs/USER-GUIDE.md).
