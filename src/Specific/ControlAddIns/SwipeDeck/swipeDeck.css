@@ -1,0 +1,244 @@
+html, body, #controlAddIn { height: 100%; margin: 0; }
+
+.sd-root {
+    --approve: #0e700e;
+    --reject: #b10e1c;
+    --delegate: #0f5fa8;
+    --ink: #242424;
+    --muted: #5c5c5c;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+    padding: 12px 16px 16px;
+    overflow: hidden;
+    color: var(--ink);
+    font: 14px/1.4 "Segoe UI", system-ui, sans-serif;
+    outline: none;
+}
+.sd-root *, .sd-root *::before { box-sizing: border-box; }
+.sd-root [hidden] { display: none !important; }
+.sd-root h2, .sd-root p, .sd-root dl, .sd-root dd { margin: 0; }
+
+.sd-header { display: flex; justify-content: space-between; align-items: center; min-height: 32px; }
+.sd-counter { font-weight: 600; }
+
+.sd-link {
+    padding: 6px 8px;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: var(--delegate);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.sd-link:hover { text-decoration: underline; }
+.sd-root button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.sd-error {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 6px 6px 6px 12px;
+    border-radius: 6px;
+    background: #fdf3f4;
+    color: var(--reject);
+}
+.sd-error span { padding: 6px 0; overflow-wrap: anywhere; }
+
+/* ---------- Deck ---------- */
+.sd-deck { position: relative; flex: 1; min-height: 0; margin: 12px 0 28px; }
+
+.sd-card {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .1);
+    transform: translateY(calc(var(--position, 0) * 10px)) scale(calc(1 - var(--position, 0) * .04));
+    transition: transform .3s ease-out, opacity .3s ease-out;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+.sd-top { cursor: grab; touch-action: none; }
+.sd-dragging { cursor: grabbing; transition: none; }
+
+/* Who and how much must never be cut to make room for the rest. */
+.sd-title, .sd-headline, .sd-amount, .sd-facts { flex: none; }
+
+.sd-title { padding-right: 8px; color: var(--muted); font-weight: 600; }
+.sd-headline {
+    display: -webkit-box;
+    margin-top: 4px !important;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 22px;
+    line-height: 1.25;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+.sd-amount { margin-top: 16px; font-size: 32px; line-height: 1.15; font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.sd-facts { display: grid; gap: 8px; margin-top: 20px !important; }
+.sd-facts > div { display: flex; justify-content: space-between; gap: 16px; }
+.sd-facts dt { flex: none; color: var(--muted); }
+.sd-facts dd { text-align: right; overflow-wrap: anywhere; }
+.sd-overdue { margin-left: 4px; padding: 1px 8px; border-radius: 10px; background: #fdf3f4; color: var(--reject); font-weight: 600; white-space: nowrap; }
+
+/* Gives way when the card is too short, so that Open record stays visible. */
+.sd-details { flex: 0 1 auto; min-height: 0; margin-bottom: 8px; overflow: hidden; }
+.sd-note { margin-top: 16px; padding: 10px 12px; overflow: hidden; border-radius: 8px; background: #f5f5f5; }
+.sd-note-label { color: var(--muted); font-size: 12px; }
+.sd-note p { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow-wrap: anywhere; }
+.sd-author { font-weight: 600; } /* 27/12/2026 SAZ: tells the approver from the requester */
+
+/* ---------- Document lines ---------- */
+.sd-line { display: flex; justify-content: space-between; gap: 16px; }
+.sd-line-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sd-line-amount { flex: none; font-variant-numeric: tabular-nums; }
+
+.sd-open { flex: none; align-self: flex-start; margin: auto 0 -8px -8px; }
+
+.sd-stamp {
+    position: absolute;
+    z-index: 1;
+    padding: 4px 14px;
+    border: 3px solid;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    opacity: 0;
+    pointer-events: none;
+}
+.sd-stamp-approve { top: 24px; left: 20px; color: var(--approve); transform: rotate(-12deg); }
+.sd-stamp-reject { top: 24px; right: 20px; color: var(--reject); transform: rotate(12deg); }
+.sd-stamp-delegate { bottom: 72px; left: 50%; color: var(--delegate); transform: translateX(-50%); }
+
+/* ---------- Buttons ---------- */
+.sd-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.sd-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    min-height: 48px;
+    padding: 4px 8px;
+    border: 1.5px solid currentColor;
+    border-radius: 24px;
+    background: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.sd-reject { color: var(--reject); }
+.sd-delegate { color: var(--delegate); }
+.sd-approve { border-color: var(--approve); background: var(--approve); color: #fff; }
+.sd-action:hover { filter: brightness(.93); }
+
+/* ---------- Rejection reason ---------- */
+.sd-sheet {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    max-height: 100%;
+    padding: 20px 20px 12px;
+    overflow: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 16px 16px 0 0;
+    background: #fff;
+    box-shadow: 0 -6px 24px rgba(0, 0, 0, .18);
+    outline: none;
+    animation: sd-rise .2s ease-out;
+}
+@keyframes sd-rise { from { transform: translateY(24px); opacity: 0; } }
+.sd-question { font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+.sd-reasons { display: flex; flex-wrap: wrap; gap: 8px; }
+.sd-chip { min-height: 40px; padding: 4px 14px; border: 1px solid #8a8a8a; border-radius: 20px; background: #fff; color: var(--ink); font: inherit; cursor: pointer; }
+.sd-chip:hover { border-color: var(--reject); background: #fdf3f4; }
+.sd-reason-row { display: flex; gap: 8px; }
+/* 16px: phones zoom in on smaller text fields. */
+.sd-reason { flex: 1; min-width: 0; padding: 0 12px; border: 1px solid #8a8a8a; border-radius: 8px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; }
+.sd-reason::placeholder { color: var(--muted); }
+.sd-reason:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.sd-reason-row .sd-action { min-height: 44px; padding: 4px 18px; }
+.sd-cancel { justify-self: start; margin-left: -8px; }
+
+/* ---------- Undo ---------- */
+.sd-toast {
+    position: absolute;
+    top: 4px;
+    right: 16px;
+    left: 16px;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 8px 3px 16px;
+    border-radius: 8px;
+    background: #242424;
+    color: #fff;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity .2s, transform .2s, visibility .2s;
+}
+.sd-toast span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sd-toast .sd-link { flex: none; }
+.sd-visible { opacity: 1; visibility: visible; transform: none; }
+.sd-toast .sd-link { color: #9fd0ff; }
+.sd-toast button:focus-visible { outline-color: #fff; }
+/* 27/12/2026 SAZ: begin - in the iPhone app, the page scrolls down to show the rejection reasons and stays there, so Undo was
+   above the screen. The bottom of the card is visible in both positions. */
+@media (pointer: coarse) {
+    .sd-toast { top: auto; bottom: 96px; }
+    /* The question takes this place. */
+    .sd-sheet:not([hidden]) + .sd-toast { top: 4px; bottom: auto; }
+}
+/* 27/12/2026 SAZ: end */
+
+/* ---------- Empty deck ---------- */
+.sd-empty { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; height: 100%; text-align: center; }
+.sd-empty p { color: var(--muted); }
+.sd-check { display: grid; place-items: center; width: 72px; height: 72px; margin-bottom: 10px; border-radius: 50%; background: #e7f3e7; color: var(--approve); font-size: 36px; }
+.sd-empty .sd-summary { margin-top: 10px; color: var(--ink); font-weight: 600; }
+
+/* ---------- Small screens ---------- */
+@media (max-height: 600px) {
+    .sd-deck { margin: 8px 0 24px; }
+    .sd-card { padding: 16px 20px; }
+    .sd-headline { -webkit-line-clamp: 2; font-size: 18px; }
+    .sd-amount { margin-top: 6px; font-size: 24px; }
+    .sd-facts { gap: 4px; margin-top: 10px !important; }
+    .sd-note { margin-top: 8px; padding: 6px 10px; }
+    .sd-note p { -webkit-line-clamp: 2; }
+}
+@media (max-width: 380px) {
+    .sd-root { padding-right: 10px; padding-left: 10px; }
+    .sd-actions { gap: 6px; }
+    .sd-action { padding: 4px; font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sd-card, .sd-toast { transition: none; }
+    .sd-sheet { animation: none; }
+}

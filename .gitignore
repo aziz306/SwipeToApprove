@@ -1,0 +1,16 @@
+# Business Central: symbols, builds and local files
+.alpackages/
+.alcache/
+.snapshots/
+.altestrunner/
+*.app
+rad.json
+
+# Personal VS Code settings: launch.json holds a tenant ID
+.vscode/
+
+# Videos are shared outside Git. Working files stay on this computer.
+docs/*.mp4
+docs/*.mp3
+docs/*.srt
+docs/*-voiceover.md

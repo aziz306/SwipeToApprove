@@ -1,0 +1,38 @@
+{
+  "id": "8f1f2805-b2b4-486b-92e6-7432c901fd7f",
+  "name": "Swipe to Approve",
+  "publisher": "Aziz Skhiri",
+  "version": "1.1.4.0",
+  "brief": "Approve, reject or delegate Business Central approval requests with a swipe.",
+  "description": "Swipe to Approve shows your open approval requests as a deck of cards. Swipe right to approve, left to reject, up to delegate. Every decision goes through the standard Business Central approval engine.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "runtime": "15.0",
+  "target": "Cloud",
+  "idRanges": [
+    {
+      "from": 50200,
+      "to": 50209
+    }
+  ],
+  "supportedLocales": [
+    "en-US",
+    "fr-FR"
+  ],
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  }
+}

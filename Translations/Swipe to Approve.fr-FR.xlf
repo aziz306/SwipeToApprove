@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="fr-FR" original="Swipe to Approve">
+    <body>
+      <group id="body">
+        <trans-unit id="Codeunit 2023102729 - NamedType 441195404" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegation is not set up for you. Ask your administrator to add you to User Setup with a substitute.</source>
+          <target>La délégation n'est pas configurée pour vous. Demandez à votre administrateur de vous ajouter dans Paramètres utilisateur avec un remplaçant.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Decision - NamedType delegationSetupErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2023102729 - NamedType 1535533684" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This approval request is no longer assigned to you.</source>
+          <target>Cette demande d'approbation ne vous est plus affectée.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Decision - NamedType notYourRequestErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2023102729 - NamedType 3384121327" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The decision %1 is not supported.</source>
+          <target>La décision %1 n'est pas prise en charge.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = name of the decision sent by the control add-in</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Decision - NamedType unknownDecisionErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 2076142645" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 approved</source>
+          <target>%1 : approuvé</target>
+          <note from="Developer" annotates="general" priority="2">%1 = title of the request. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType approvedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 4279946401" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve</source>
+          <target>Approuver</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType approveTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 700902279" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Why reject %1?</source>
+          <target>Pourquoi rejeter %1 ?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = title of the request. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType askReasonTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 2512908290" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancel</source>
+          <target>Annuler</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType cancelTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 151439983" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Changes</source>
+          <target>Modifications</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType changesTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 3613857916" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Comments (%1)</source>
+          <target>Commentaires (%1)</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of comments of the document. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType commentsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 505909786" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central did not receive the decision. Try again.</source>
+          <target>Business Central n'a pas reçu la décision. Réessayez.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType connectionTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 2376270165" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 delegated</source>
+          <target>%1 : délégué</target>
+          <note from="Developer" annotates="general" priority="2">%1 = title of the request. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType delegatedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 3980498689" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate</source>
+          <target>Déléguer</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType delegateTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 3322792046" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dismiss</source>
+          <target>Fermer</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType dismissTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 3448830816" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Due</source>
+          <target>Échéance</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType dueTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 2569650492" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You have no approval requests waiting.</source>
+          <target>Aucune demande d'approbation en attente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType emptyTextTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 602258119" size-unit="char" translate="yes" xml:space="preserve">
+          <source>All caught up</source>
+          <target>Tout est à jour</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType emptyTitleTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 3349451765" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Incorrect details</source>
+          <target>Informations incorrectes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType incorrectDetailsTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 2588904751" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lines (%1)</source>
+          <target>Lignes (%1)</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of lines of the document. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType linesTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 4026605685" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Missing document</source>
+          <target>Document manquant</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType missingDocumentTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 799166100" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 was not saved: %2</source>
+          <target>%1 : décision non enregistrée. %2</target>
+          <note from="Developer" annotates="general" priority="2">%1 = title of the request, %2 = error message. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType notSavedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 4236533728" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open record</source>
+          <target>Ouvrir l'enregistrement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType openTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 1689105476" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Another reason (optional)</source>
+          <target>Autre motif (facultatif)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType otherReasonTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 2018412757" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Over budget</source>
+          <target>Budget dépassé</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType overBudgetTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 1714964910" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Overdue</source>
+          <target>En retard</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType overdueTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 1222827663" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refresh</source>
+          <target>Actualiser</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType refreshTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 3994790202" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 rejected</source>
+          <target>%1 : rejeté</target>
+          <note from="Developer" annotates="general" priority="2">%1 = title of the request. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType rejectedTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 858128417" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject</source>
+          <target>Rejeter</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType rejectTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 4065499104" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 to approve</source>
+          <target>%1 à approuver</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of open requests. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType remainingTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 2007119045" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Requested by</source>
+          <target>Demandé par</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType requestedByTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 283016880" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This session: %1 approved, %2 rejected, %3 delegated</source>
+          <target>Cette session : %1 approuvé(s), %2 rejeté(s), %3 délégué(s)</target>
+          <note from="Developer" annotates="general" priority="2">%1, %2, %3 = numbers of requests. Replaced by the control add-in.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType summaryTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2923261914 - NamedType 3042619468" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Undo</source>
+          <target>Annuler</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approval Deck - NamedType undoTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 2115169552 - NamedType 85403565" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your last decision was not saved: %1</source>
+          <target>Votre dernière décision n'a pas été enregistrée : %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Swipe to Approve - NamedType lastDecisionNotSavedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2115169552 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Swipe to Approve</source>
+          <target>Approuver d'un geste</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Swipe to Approve - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 975335766 - Action 1177646673 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
+          <source>Handle your open approval requests as a deck of cards: swipe right to approve, left to reject, up to delegate.</source>
+          <target>Traitez vos demandes d'approbation ouvertes comme un paquet de cartes : balayez à droite pour approuver, à gauche pour rejeter, vers le haut pour déléguer.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ENW Requests to Approve - Action ENW SwipeMode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 975335766 - Action 1177646673 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3319760346">
+          <source>Swipe Mode</source>
+          <target>Mode balayage</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension ENW Requests to Approve - Action ENW SwipeMode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 2115169552 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Swipe to Approve</source>
+          <target>Approuver d'un geste</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet Swipe to Approve - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

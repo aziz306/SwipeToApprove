@@ -1,0 +1,7 @@
+{
+  "name": "Swipe to Approve rules",
+  "description": "File naming (<ID>-<ObjectName>.<objecttype>.al) replaces the CodeCop file name rule.",
+  "rules": [
+    { "id": "AA0215", "action": "None", "justification": "Project file naming convention." }
+  ]
+}
